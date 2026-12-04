@@ -1,0 +1,11 @@
+{
+  "format": "ink-web-public-source-export-v1",
+  "source_revision": "3ed6ddaa4ac1399c19fecc17b06f679b8a5d60ff",
+  "source_package": "@ink/web-ir",
+  "source_files": {
+    "packages/web-ir/index.mjs": "25a301f43ea2e9b0074ffc6b31abd3585547cffbf57197432a95f0c3a901ac3d",
+    "packages/web-ir/storage-retention.json": "1ba5daab8b7777662f5c3abb9249976d1b823c68dbe4c3266ad614ad844d6e9e"
+  },
+  "internal_dependencies": {},
+  "scope": "Declared authored package/runtime source export. Repository packaging and dependency pins are derived metadata; no frontend/source/target equivalence proof is inferred."
+}
